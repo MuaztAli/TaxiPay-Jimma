@@ -1,0 +1,25 @@
+{
+  "$schema": "https://unpkg.com/wrangler@4/config-schema.json",
+  "name": "taxipay-jimma",
+  "main": "src/worker.ts",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": [
+      "/api/*"
+    ]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "taxipay-db",
+      "database_id": "55f1a661-36f9-4081-af46-c1f550dc81e5"
+    }
+  ],
+  "workers_dev": true,
+  "build": {
+    "command": "npm run build"
+  }
+}
