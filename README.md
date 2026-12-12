@@ -115,7 +115,7 @@
 
 ## Team — Group 6 (Jimma University)
 
-Built by **Group 6** for the **JUSCDC & Interledger Foundation Open Payments & Digital Financial Inclusion Program** at Jimma University (JIT Campus):
+Built by **Group 6** for the **JUSCDC & Interledger Foundation Open Payments & Digital Financial Inclusion Program** at Jimma University (Main Campus):
 
 * **Muaz Tahir Aliyi** (`@MuaztAli`)
 * **Salahadin Hassen**
